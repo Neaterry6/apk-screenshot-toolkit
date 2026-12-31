@@ -1,0 +1,20 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+
+[project]
+name="apk-screenshot-toolkit"
+version="0.1.0"
+description="Screenshot and screen-record Android apps/APKs over ADB — install, launch, rotate landscape/portrait, capture, pull."
+readme="README.md"
+requires-python=">=3.10"
+license={text="MIT"}
+authors=[{name="Akewushola Abdulbakri Temitope"}]
+keywords=["python","cli","toolkit"]
+classifiers=["License :: OSI Approved :: MIT License","Programming Language :: Python :: 3"]
+
+[project.scripts]
+apk-screenshot="apk_screenshot.cli:main"
+
+[tool.setuptools.packages.find]
+where=["src"]
